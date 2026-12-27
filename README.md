@@ -17,3 +17,6 @@
 6. Update the components
 7. Update the pipeline
 8. Update the main.py
+
+## ML flow server
+ mlflow server   --backend-store-uri sqlite:///mlflow.db   --host 127.0.0.1   --port 5000

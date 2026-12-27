@@ -4,7 +4,6 @@ notebook
 numpy
 scikit-learn
 matplotlib
-python-box
 pyYAML
 tqdm
 ensure
@@ -13,5 +12,3 @@ types-PyYAML
 Flask
 Flask-Cors
 python-box==6.1.0
-mlflow
-ensure
