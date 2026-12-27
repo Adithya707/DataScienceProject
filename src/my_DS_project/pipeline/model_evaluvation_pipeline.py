@@ -4,7 +4,7 @@ from src.my_DS_project.components.model_eval import ModelEvaluation
 
 STAGE_NAME="Model Traing"
 
-class ModelTrainingPipeline:
+class ModelEvalPipeline:
     def __init__(self):
         pass
 

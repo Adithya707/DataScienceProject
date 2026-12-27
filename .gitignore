@@ -1,2 +1,14 @@
 logs/
 artifacts/
+# Ignore all Python compiled files
+*.pyc
+
+# Ignore Python cache directories
+__pycache__/
+
+# Ignore MLflow database
+mlflow.db
+
+# Ignore MLflow local artifacts
+mlruns/
+mlartifacts/
