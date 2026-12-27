@@ -12,3 +12,4 @@ joblib
 types-PyYAML
 Flask
 Flask-Cors
+python-box==6.1.0
